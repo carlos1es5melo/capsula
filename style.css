@@ -1,0 +1,26 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color: lightgray;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color: gray;
+    padding: 8px;
+}
+
+main{
+    background-color: whitesmoke;
+    margin: auto;
+    width: 360px;
+    border-radius: 8px;
+}
+
+#resposta{
+    margin: 20px;
+}
